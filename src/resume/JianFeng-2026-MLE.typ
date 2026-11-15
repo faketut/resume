@@ -44,9 +44,10 @@
 #include "../sections/common/edu.typ"
 
 = Projects
-#include "../sections/projects/en/ArmyOfSafeguard.typ"
+#include "../sections/projects/en/ForgeBench.typ"
 #gap()
-#include "../sections/projects/en/GhostPilot.typ"
+#include "../sections/projects/en/ArmyOfSafeguard.typ"
+
 = Achievements
 - *Velocity Co-op Problem Award* (top cohort submission); Moonshot Hackathon Top 100 finalist Award; WorldQuant Brain Gold Level (research consultant candidate)
 - As UX Research Hub Director, owned community growth and programming end-to-end: ran member research, secured a Google UXR guest speaker (*~50 attendees*, *~50 new members*), grew membership *32× (10→318)*, and managed event funding with the executive team.

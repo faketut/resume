@@ -33,8 +33,10 @@
 #subheading("Waterloo Aerial Robotics Group", "Autonomy Member", "Jan 2025 – Apr 2025", "Waterloo, ON")
 - Rebuilt telemetry for the UAV ground-station console (React/TypeScript, Python WebSocket, ROS), restoring *5 dashboard panels* and adding session record/replay for *~4.2 hours* of flight logs within a *64 MiB* memory bound.
 #gap()
-#subheading("Lansi Institute of Artificial Intelligence in Medicine", "Data Analyst", "May 2024 – Dec 2024", "Remote")
+#subheading("Lansi Institute of Artificial Intelligence in Medicine", "Data Engineer", "May 2024 – Dec 2024", "Remote")
 - Parallelized preprocessing of *~100GB of multi-omics data* with per-sample Python multiprocessing, cutting runtime *89%, from days to hours* for an international T2D research collaboration.
+- Architected an internal data warehouse on a *NAS server* using *PostgreSQL* and *Airflow*, automating ETL pipelines and enabling self-service, warehouse-style SQL analytics for researchers.
+
 #gap()
 #subheading("Sanyang Technology Co., Ltd.", "Software Engineer", "Jun 2024 – Nov 2024", "Guangdong, China")
 - Translated business-analyst requirements into implementation design and built a Java/Spring job-shop scheduling algorithm, APIs, and interactive Gantt renderer end-to-end.
@@ -44,10 +46,6 @@
 #include "../sections/common/edu.typ"
 
 = Projects
-#include "../sections/projects/en/Legos.typ"
-#gap()
-#include "../sections/projects/en/MiniKV.typ"
-#gap()
 #include "../sections/projects/en/wlp4-compiler.typ"
 = Achievements
 - *Velocity Co-op Problem Award* (top submission in cohort); Moonshot Hackathon Winner
