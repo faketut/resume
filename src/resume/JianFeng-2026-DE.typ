@@ -24,7 +24,7 @@
 - Fine-tuned four specialist DeBERTa detectors with LoRA and co-designed a learned aggregator; measured *sub-50ms inference on a T4* and *~80% F1 / 95%+ end-to-end accuracy* on held-out data.
 - Compared learned fusion with fixed-threshold baselines and red-teamed against Llama-3-8B on *5K prompts*; used error analysis to reduce medical/education false positives.
 #gap()
-#subheading("Treasury Board Secretariat", "Software Developer", "Sep 2025 – Dec 2025", "Toronto, ON, Canada")
+#subheading("Ontario Treasury Board Secretariat", "Software Developer", "Sep 2025 – Dec 2025", "Toronto, ON, Canada")
 - Automated validation and normalization of duplicate/invalid titles in a *5K-firm dataset*, reducing manual processing time *85%* and enabling analyst peer-group reporting.
 - Tuned SQL stored procedures and indexes to cut report load time *30%*; migrated *30 tests across five suites* to Azure DevOps CI/CD, with the framework adopted by *two QA teams*.
 #gap()
@@ -48,4 +48,4 @@
 - Added feedback-driven signal reweighting to surface recurring unresolved deviations and monitoring blind spots.
 
 = Achievements
-- *Velocity Co-op Problem Award* (top submission in cohort); Moonshot Hackathon Winner; Grew UX Research Hub *32× (10→318 members)*.
+- Velocity Co-op Problem Award; Moonshot Hackathon Winner; Grew UX Research Hub *32× (10→318 members)*.

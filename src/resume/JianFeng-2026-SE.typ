@@ -1,9 +1,9 @@
 #import "../template.typ": resume-defaults, gap, skills, subheading, project
 
 #show: resume-defaults.with(
-  bullet-spacing: 5.8pt,
-  list-spacing-above: 5.2pt,
-  section-spacing-above: 14pt,
+  bullet-spacing: 7pt,
+  list-spacing-above: 6pt,
+  section-spacing-above: 10pt,
   section-spacing-below: 5.5pt,
 )
 
@@ -26,7 +26,7 @@
 - Trained four DeBERTa expert models and co-designed an aggregator with an advisor; neutral-context training reduced medical/education false positives, with *sub-50ms inference on a T4*.
 - Evaluated the ensemble on benchmark data against fixed-threshold fusion and industry models, reaching *~80% F1 and 95%+ end-to-end accuracy*; red-teamed against Llama-3-8B on *5K prompts*.
 #gap()
-#subheading("Treasury Board Secretariat", "Software Developer", "Sep 2025 – Dec 2025", "Toronto, ON, Canada")
+#subheading("Ontario Treasury Board Secretariat", "Software Developer", "Sep 2025 – Dec 2025", "Toronto, ON, Canada")
 - Automated duplicate/invalid job-title cleanup for a *5K-firm dataset*, reducing manual processing time *85%*; tuned SQL procedures and indexes to cut report load time *30%*.
 - Migrated *30 Selenium tests across five suites* to Katalon on Azure DevOps CI/CD; executive demo drove adoption by *two QA teams*.
 #gap()
@@ -45,8 +45,10 @@
 = Education
 #include "../sections/common/edu.typ"
 
-= Projects
-#include "../sections/projects/en/wlp4-compiler.typ"
 = Achievements
-- *Velocity Co-op Problem Award* (top submission in cohort); Moonshot Hackathon Winner
-- As UX Research Hub Director, owned community growth and programming end-to-end: ran member research, secured a Google UXR guest speaker (*~50 attendees*, *~50 new members*), grew membership *32× (10→318)*, and managed event funding with the executive team.
+- Velocity Co-op Problem Award; Moonshot Hackathon Winner
+- As club (UX Research Hub) Director, owned community growth and programming end-to-end: ran member research, secured a Google UXR guest speaker (*\~50 attendees*, *\~50 new members*), grew membership *32× (10→318)*, and managed event funding with the executive team.
+
+= Projects
+#include "../sections/projects/en/CabStream_ETL.typ"
+#include "../sections/projects/en/wlp4-compiler.typ"

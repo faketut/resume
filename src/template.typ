@@ -50,7 +50,7 @@
 #let rule-stroke = 0.4pt                  // \titlerule, unscaled
 
 #let resume-defaults(
-  font: text-font,
+  font: text-font, 
   body,
   bullet-spacing: bullet-gap,
   list-spacing-above: list-above,

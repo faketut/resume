@@ -1,6 +1,6 @@
 #import "../../../template.typ": subheading
 
-#subheading("Treasury Board Secretariat", "Software Developer", "Sep 2025 – Dec 2025", "Toronto, ON, Canada")
+#subheading("Ontario Treasury Board Secretariat", "Software Developer", "Sep 2025 – Dec 2025", "Toronto, ON, Canada")
 - Built the job-title normalization module for a *5K-firm public dataset* (.NET MVC + SQL Server), cutting *85%* of the administrative backlog that had blocked analyst peer-group and governance reporting.
 - Migrated *30 Selenium tests across five suites* to Katalon on Azure DevOps CI/CD; the executive demo led two other QA teams to adopt the framework and cut their no-code onboarding.
 - Refactored platform modules and tuned SQL — rebuilt stored procedures, added indexes, removed cursors — cutting report page load *30%*.

@@ -18,10 +18,6 @@
   ("AI/ML", [LLM agents, LangChain, Hugging Face, XGBoost, SMR-MR, multi-omics data analysis]),
 ))
 = Projects
-#project("Legos | Product Lead | BTCUSDT Trading Infrastructure", url: "https://github.com/faketut/legos")
-- Owned the product spec for a BTC/USDT spot and perpetual-futures market-making system — user stories, acceptance criteria, latency SLOs, and hard risk limits (position caps, drawdown) that drove the Rust pipeline design.
-- Modeled exchange mechanics end-to-end — order lifecycle, funding/basis, and fee tiers — and validated them against *10M ticks at 70 ns p99 in-process latency* (excluding network I/O), with *88 tests* across data, strategy, risk, and Binance testnet order flow.
-#gap()
 #project("Smart Handoff | Product Lead | Co-operators Designathon")
 - Ran product discovery and mapped the anonymous-visitor-to-advisor journey in Figma; defined the advisor-routing concept, prioritizing by customer intent and advisor capacity.
 - Pitched a segmented omni-channel go-to-market strategy with measurable success criteria — projected *25% higher qualified lead capture* and *40% more high-intent customer volume* at a controlled CAC (designathon estimates, not measured outcomes).
@@ -31,7 +27,7 @@
 - Translated access-control and auditability requirements into a *GitHub App token exchange* (PyGithub) with team-scoped validation, least-privilege permissions, and audit trails, supporting compliance review across catalog automations.
 - Partnered with platform engineers on AKS cluster and certificate checks, enabling a *Foundry LLM agent* to diff GitOps PRs against live cluster state and flag release-blocking misconfigurations before production.
 #gap()
-#subheading("Treasury Board Secretariat", "Software Developer", "Sep 2025 – Dec 2025", "Toronto, ON, Canada")
+#subheading("Ontario Treasury Board Secretariat", "Software Developer", "Sep 2025 – Dec 2025", "Toronto, ON, Canada")
 - Facilitated requirements and UAT sessions with QA teams and executives; turned feedback into user stories, demoed features, and secured sign-off to migrate *30 Selenium tests across five suites* to Katalon — driving adoption by *two QA teams* and cutting onboarding time for new QA analysts.
 - Scoped and prioritized a job-title normalization initiative for a *5K-firm public dataset*, cutting the administrative backlog *85%* and unblocking peer-group and governance reporting.
 - Improved analyst-facing report load time *30%* by rebuilding stored procedures, adding indexes, and removing cursors, lifting dashboard responsiveness for governance analysts.

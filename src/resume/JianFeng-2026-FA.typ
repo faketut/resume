@@ -18,7 +18,7 @@
 - Improved operational reliability for an internal financial-services platform used by thousands of developers; automated *1K+ daily cross-system operations* with a *99% success rate* using request pre-validation and failure handling, surfacing rare edge cases for follow-up.
 - Secured platform integrations by replacing plaintext credentials with *GitHub App token exchange* and team-scoped permissions; integrated live AKS and certificate checks into a Foundry agent to flag GitOps deployment mismatches.
 #gap()
-#subheading("Treasury Board Secretariat", "Software Developer", "Sep 2025 – Dec 2025", "Toronto, ON, Canada")
+#subheading("Ontario Treasury Board Secretariat", "Software Developer", "Sep 2025 – Dec 2025", "Toronto, ON, Canada")
 - Improved data quality in a *5K-firm public dataset* by automating duplicate and invalid job-title cleanup, reducing manual processing time *85%* and enabling peer-group and governance analysis.
 - Optimized analyst reporting queries to cut load time *30%*; migrated *30 tests across five suites* to Katalon, adopted by *two QA teams* after a demo.
 #gap()
@@ -44,5 +44,5 @@
 - Returns are account-level and not benchmark-adjusted; positions informed by Morningstar research and major news.
 
 = Achievements
-- 3rd of *45 teams* (School of Accounting and Finance students), SAF Investment Research Challenge; finalist, 7th Annual SAF Strategy Case Competition; WorldQuant Brain Gold Level (*20 quality alphas; Research Consultant candidate*).
-- As UX Research Hub Director, owned community growth and programming end-to-end: ran member research, secured a Google UXR guest speaker (*~50 attendees*, *~50 new members*), grew membership *32× (10→318)*, and managed event funding with the executive team.
+- 3rd place, 12th SAF Investment Research Challenge; finalist, 7th Annual SAF Strategy Case Competition; WorldQuant Brain Gold Level.
+- As club (UX Research Hub) Director, owned community growth and programming end-to-end: ran member research, secured a Google UXR guest speaker (*\~50 attendees*, *\~50 new members*), grew membership *32× (10→318)*, and managed event funding with the executive team.

@@ -26,7 +26,7 @@
 - Fine-tuned four specialist DeBERTa safety models with LoRA and co-designed a learned aggregator; neutral-context training reduced medical/education false positives, with *sub-50ms inference on a T4*.
 - Compared learned fusion with fixed-threshold baselines (*~80% F1, 95%+ end-to-end accuracy on held-out data*) and red-teamed against Llama-3-8B on *5K prompts*.
 #gap()
-#subheading("Treasury Board Secretariat", "Software Developer", "Sep 2025 – Dec 2025", "Toronto, ON, Canada")
+#subheading("Ontario Treasury Board Secretariat", "Software Developer", "Sep 2025 – Dec 2025", "Toronto, ON, Canada")
 - Automated duplicate/invalid job-title cleanup in a *5K-firm dataset*, reducing manual processing time *85%*; tuned SQL to cut report load time *30%*.
 - Migrated *30 Selenium tests across five suites* to Katalon on Azure DevOps CI/CD; executive demo drove adoption by *two QA teams*.
 #gap()
@@ -44,10 +44,10 @@
 #include "../sections/common/edu.typ"
 
 = Projects
-#include "../sections/projects/en/ForgeBench.typ"
-#gap()
 #include "../sections/projects/en/ArmyOfSafeguard.typ"
+#gap()
+#include "../sections/projects/en/CabStream_ETL.typ"
 
 = Achievements
 - *Velocity Co-op Problem Award* (top cohort submission); Moonshot Hackathon Top 100 finalist Award; WorldQuant Brain Gold Level (research consultant candidate)
-- As UX Research Hub Director, owned community growth and programming end-to-end: ran member research, secured a Google UXR guest speaker (*~50 attendees*, *~50 new members*), grew membership *32× (10→318)*, and managed event funding with the executive team.
+- As club (UX Research Hub) Director, owned community growth and programming end-to-end: ran member research, secured a Google UXR guest speaker (*~50 attendees*, *~50 new members*), grew membership *32× (10→318)*, and managed event funding with the executive team.
