@@ -31,17 +31,11 @@
 - Applied XGBoost and SMR/MR#super[2] across a *68-study meta-analysis* to screen evidence and narrow candidate drug targets for published research.
 
 = Projects
-#include "../sections/projects/en/cfm301-efficient-portfolio.typ"
+#include "../sections/projects/en/cfm301-canadian-real-estate.typ"
 #gap()
-#include "../sections/projects/en/cfm301-ey-factor.typ"
+#include "../sections/projects/en/qmj-tsx.typ"
 #gap()
-#project("Snowball Pricer | Basket Autocallable Options", url: "https://github.com/faketut/snowball-pricer")
-- Built a market-data-to-pricing pipeline for basket autocallables: option-chain feeds → SSVI implied-volatility surface → Dupire local-vol Monte Carlo pricing and Greeks.
-- Defined a model error budget for sampling, stale market data, and model-vs-dealer pricing differences; default yfinance feed is delayed, with Questrade L1 as an optional real-time feed.
-#gap()
-#project("Self-Directed Stocks & ETFs | moomoo, Wealthsimple")
-- During ~1 year of active trading in 2025, broker-displayed account returns were *+30% paper* (moomoo) and *+25% live* (Wealthsimple), calculated as (ending value − initial value) / initial value.
-- Returns are account-level and not benchmark-adjusted; positions informed by Morningstar research and major news.
+#include "../sections/projects/en/snowball-pricer.typ"
 
 = Achievements
 - 3rd place, 12th SAF Investment Research Challenge; finalist, 7th Annual SAF Strategy Case Competition; WorldQuant Brain Gold Level.

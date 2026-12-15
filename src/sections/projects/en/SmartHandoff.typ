@@ -1,5 +1,4 @@
 #import "../../../template.typ": project
 
 #project("Smart Handoff | Co-operators Designathon")
-- Designed Figma flows that turn anonymous digital visitors into actionable customer profiles, targeting a *25% increase* in qualified lead capture.
-- Proposed intent- and capacity-based advisor routing plus a paid-media plan aimed at *40% growth* in high-intent traffic within acquisition-cost limits.
+- Designed Figma flows and proposed intent- and capacity-based advisor routing plus a paid-media plan to lift qualified lead capture *25%* and high-intent traffic *40%* within acquisition-cost limits.

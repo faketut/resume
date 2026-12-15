@@ -9,10 +9,9 @@
 
 = Skills
 #skills((
-  ("Languages & SQL", [Python, SQL, Java, C\#]),
-  ("Data Engineering", [ETL/ELT, Apache Airflow, dbt, data modeling, data quality testing]),
-  ("Cloud & DevOps", [GCP, Azure, Terraform, Azure DevOps, Docker, Kubernetes]),
-  ("Data & ML Platforms", [BigQuery, SQL Server, MySQL, PostgreSQL, PyTorch, Hugging Face, LoRA])
+  ("Languages", [Python, SQL, Java, C\#]),
+  ("Tools", [Apache Airflow, dbt, GCP, Azure, Terraform, Docker, Kubernetes]),
+  ("Others", [BigQuery, SQL Server, MySQL, PostgreSQL, PyTorch, Jira, Confluence, GitHub, Linux])
 ))
 
 = Experience
@@ -39,13 +38,9 @@
 - Built a Gantt visualizer for job-shop scheduling benchmarks and shipped Spring Boot/MySQL APIs serving dashboards and downstream ETL; demoed with production data and secured team sign-off.
 
 = Projects
-#project("CabStream ETL | Airflow, dbt, BigQuery, GCP", url: "https://github.com/faketut/CabStream-ETL")
-- Implemented and ran an end-to-end NYC taxi data pipeline: Airflow ingestion to GCS/BigQuery, dbt staging/dimensional models and marts, and Looker Studio reporting.
-- Provisioned infrastructure with Terraform; added dbt freshness/uniqueness checks and CI tests for Airflow DAG logic.
+#include "../sections/projects/en/CabStream_ETL.typ"
 #gap()
-#project("Anchor | Python", url: "https://github.com/faketut/Anchor")
-- Built a Splunk monitoring agent that learns healthy baselines, ranks anomalous events, and generates LLM-assisted SPL investigation suggestions.
-- Added feedback-driven signal reweighting to surface recurring unresolved deviations and monitoring blind spots.
+#include "../sections/projects/en/Anchor.typ"
 
 = Achievements
 - Velocity Co-op Problem Award; Moonshot Hackathon Winner; Grew UX Research Hub *32× (10→318 members)*.

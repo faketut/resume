@@ -11,10 +11,9 @@
 
 = Skills
 #skills((
-  ("Machine Learning", [PyTorch, Hugging Face Transformers, LoRA, scikit-learn, XGBoost]),
-  ("Methods", [model fine-tuning, ensemble learning, statistical analysis, evaluation, error analysis]),
-  ("Programming", [Python, Java, C/C++, SQL, TypeScript]),
-  ("Systems", [Azure, GCP, Kubernetes, Docker, Git, Linux, REST, WebSockets])
+  ("ML", [PyTorch, Hugging Face, MCP, LoRA, scikit-learn]),
+  ("Languages", [Python, Java, C/C++, SQL, TypeScript]),
+  ("Tools", [Azure, GCP, Kubernetes, Docker, Git, Linux, REST, WebSockets])
 ))
 = Experience
 
@@ -46,7 +45,7 @@
 = Projects
 #include "../sections/projects/en/ArmyOfSafeguard.typ"
 #gap()
-#include "../sections/projects/en/CabStream_ETL.typ"
+#include "../sections/projects/en/ZoomInInspector.typ"
 
 = Achievements
 - *Velocity Co-op Problem Award* (top cohort submission); Moonshot Hackathon Top 100 finalist Award; WorldQuant Brain Gold Level (research consultant candidate)

@@ -7,10 +7,10 @@
 #include "../sections/common/edu.typ"
 = Skills
 #skills((
-  ("Programming & SQL", [Python, SQL, R, pandas]),
-  ("Data Science", [scikit-learn, XGBoost, PyTorch, Hugging Face Transformers, LoRA, time series]),
-  ("Data Platforms", [Airflow, dbt, BigQuery, PostgreSQL, MySQL, SQL Server]),
-  ("Analytics & BI", [statistical analysis, feature engineering, Excel, Power BI, Tableau, Looker Studio]),
+  ("Languages", [Python, SQL, R, pandas]),
+  ("ML", [scikit-learn, XGBoost, PyTorch, Hugging Face, Transformers, LoRA, time series]),
+  ("Tools", [Airflow, dbt, BigQuery, PostgreSQL, MySQL, SQL Server, Terraform, Kubernetes, Linux, Docker]),
+  ("", [Excel (vlookup), Power BI, Tableau, Looker Studio]),
   ("Finance", [equity research, DCF/IRR, portfolio analysis, risk management, factor investing, derivatives, fixed income, credit])
 ))
 
@@ -36,9 +36,7 @@
 - Applied XGBoost and SMR/MR#super[2] across a *68-study meta-analysis* to screen evidence and prioritize candidate drug targets for published research.
 
 = Projects
-#include "../sections/projects/en/cfm301-efficient-portfolio.typ"
-#gap()
-#include "../sections/projects/en/cfm301-ey-factor.typ"
+#include "../sections/projects/en/cfm301-canadian-real-estate.typ"
 #gap()
 #include "../sections/projects/en/CabStream_ETL.typ"
 
